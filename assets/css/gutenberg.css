@@ -1,0 +1,104 @@
+/* RDS Image Generator - Gutenberg Widget Styles */
+
+/* Document panel styling */
+.rds-document-panel .components-panel__body {
+  border-top: 1px solid #e0e0e0;
+  border-bottom: none;
+  margin-top: 0;
+}
+
+.rds-document-panel .components-panel__body-toggle {
+  color: #1e1e1e;
+  font-weight: 600;
+  padding: 16px;
+}
+
+.rds-document-panel .components-panel__body-toggle:hover {
+  background-color: #f0f0f0;
+}
+
+.rds-document-panel .components-panel__body-toggle .dashicons {
+  margin-right: 8px;
+  color: #764ba2;
+}
+
+/* Widget container */
+.rds-gutenberg-widget {
+  padding: 0 16px 16px 16px;
+}
+
+/* Generate button styles */
+.rds-generate-button {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  color: white;
+  font-weight: bold;
+  text-transform: none;
+  letter-spacing: normal;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+  transition: all 0.2s ease;
+}
+
+.rds-generate-button:hover {
+  background: linear-gradient(135deg, #5a67d8 0%, #6b46c1 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.rds-generate-button:focus {
+  box-shadow:
+    0 0 0 2px white,
+    0 0 0 4px #667eea;
+  outline: none;
+}
+
+.rds-generate-button:active {
+  transform: translateY(0);
+  box-shadow: 0 1px 4px rgba(102, 126, 234, 0.3);
+}
+
+/* Button icon */
+.rds-generate-button .dashicons {
+  vertical-align: middle;
+  margin-right: 8px;
+  font-size: 18px;
+  width: 18px;
+  height: 18px;
+}
+
+/* Description text */
+.rds-gutenberg-widget p {
+  margin: 0 0 10px 0;
+  color: #757575;
+  font-size: 12px;
+  line-height: 1.4;
+  text-align: center;
+}
+
+/* Thickbox modal adjustments for Gutenberg */
+#TB_window.rds-generator-modal {
+  z-index: 1000000; /* Above Gutenberg interface */
+}
+
+#TB_overlay.rds-generator-modal {
+  z-index: 100000;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 782px) {
+  .rds-gutenberg-widget {
+    padding: 0 12px 12px 12px;
+  }
+
+  .rds-generate-button {
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+
+  .rds-generate-button .dashicons {
+    font-size: 16px;
+    width: 16px;
+    height: 16px;
+    margin-right: 6px;
+  }
+}
